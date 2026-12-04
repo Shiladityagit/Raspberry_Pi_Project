@@ -4,6 +4,10 @@
 This project presents a wireless, standalone embedded vision system that performs real-time image dehazing and object detection in low-visibility environments. Built for edge deployment using a Raspberry Pi, it integrates an optimized deep learning pipeline and it runs on localhost of Raspberry Pi.
 
 ---
+## 📽️ Demo Video
+
+[▶️ Watch Demo (Google Drive)](https://drive.google.com/file/d/1sDhG_0EkpA2Ef8wuL2IHMrGJysLdMkpt/view?usp=sharing)
+---
 
 ## Problem Statement
 
@@ -22,11 +26,6 @@ Design a **low-cost**, **wireless**, and **deployable edge solution** that:
 - Runs completely on Edge Computing devices
 - Interfaces through a local web app over Wi-Fi
 
----
-
-## 📽️ Demo Video
-
-[▶️ Watch Demo (Google Drive)](https://drive.google.com/file/d/1sDhG_0EkpA2Ef8wuL2IHMrGJysLdMkpt/view?usp=sharing)
 
 ---
 
